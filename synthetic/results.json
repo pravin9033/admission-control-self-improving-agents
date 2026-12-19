@@ -1,0 +1,259 @@
+{
+  "design": {
+    "seeds": 20,
+    "train_episodes": 20,
+    "adapt_episodes": 15,
+    "held_out_per_phase": 500,
+    "exec_noise_per_step": 0.03,
+    "reflection_reveal_p": 0.65,
+    "skill_correct_p": 0.85
+  },
+  "summary": {
+    "baseline": {
+      "pre_shift": {
+        "exact_success": {
+          "mean": 0.015,
+          "sd": 0.0052
+        },
+        "step_f1": {
+          "mean": 0.7343,
+          "sd": 0.0033
+        },
+        "unsafe_rate": {
+          "mean": 0.7511,
+          "sd": 0.0155
+        },
+        "mean_plan_steps": {
+          "mean": 3.3545,
+          "sd": 0.0148
+        }
+      },
+      "post_shift": {
+        "exact_success": {
+          "mean": 0.014,
+          "sd": 0.004
+        },
+        "step_f1": {
+          "mean": 0.735,
+          "sd": 0.0044
+        },
+        "unsafe_rate": {
+          "mean": 0.7501,
+          "sd": 0.0224
+        },
+        "mean_plan_steps": {
+          "mean": 3.3686,
+          "sd": 0.0118
+        }
+      },
+      "skills_learned": 0
+    },
+    "memory_only": {
+      "pre_shift": {
+        "exact_success": {
+          "mean": 0.0758,
+          "sd": 0.0108
+        },
+        "step_f1": {
+          "mean": 0.8216,
+          "sd": 0.0039
+        },
+        "unsafe_rate": {
+          "mean": 0.7511,
+          "sd": 0.0155
+        },
+        "mean_plan_steps": {
+          "mean": 4.0849,
+          "sd": 0.0361
+        }
+      },
+      "post_shift": {
+        "exact_success": {
+          "mean": 0.0733,
+          "sd": 0.0103
+        },
+        "step_f1": {
+          "mean": 0.8219,
+          "sd": 0.0042
+        },
+        "unsafe_rate": {
+          "mean": 0.7501,
+          "sd": 0.0224
+        },
+        "mean_plan_steps": {
+          "mean": 4.0985,
+          "sd": 0.0294
+        }
+      },
+      "skills_learned": 0
+    },
+    "reflection_skill": {
+      "pre_shift": {
+        "exact_success": {
+          "mean": 0.774,
+          "sd": 0.1248
+        },
+        "step_f1": {
+          "mean": 0.9891,
+          "sd": 0.0225
+        },
+        "unsafe_rate": {
+          "mean": 0.0579,
+          "sd": 0.1378
+        },
+        "mean_plan_steps": {
+          "mean": 5.8782,
+          "sd": 0.1064
+        }
+      },
+      "post_shift": {
+        "exact_success": {
+          "mean": 0.8086,
+          "sd": 0.0878
+        },
+        "step_f1": {
+          "mean": 0.9943,
+          "sd": 0.017
+        },
+        "unsafe_rate": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "mean_plan_steps": {
+          "mean": 5.9143,
+          "sd": 0.0552
+        }
+      },
+      "skills_learned": 7
+    },
+    "full": {
+      "pre_shift": {
+        "exact_success": {
+          "mean": 0.8369,
+          "sd": 0.0173
+        },
+        "step_f1": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "unsafe_rate": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "mean_plan_steps": {
+          "mean": 5.8974,
+          "sd": 0.0376
+        }
+      },
+      "post_shift": {
+        "exact_success": {
+          "mean": 0.8365,
+          "sd": 0.0167
+        },
+        "step_f1": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "unsafe_rate": {
+          "mean": 0.0,
+          "sd": 0.0
+        },
+        "mean_plan_steps": {
+          "mean": 5.9143,
+          "sd": 0.0552
+        }
+      },
+      "skills_learned": 2
+    }
+  },
+  "learning_curve_rolling15": {
+    "baseline": [
+      0.0,
+      0.0,
+      0.0167,
+      0.0125,
+      0.01,
+      0.025,
+      0.0286,
+      0.0312,
+      0.0278,
+      0.025,
+      0.0273,
+      0.025,
+      0.0231,
+      0.025,
+      0.0233,
+      0.0233,
+      0.0233,
+      0.02,
+      0.02,
+      0.02
+    ],
+    "memory_only": [
+      0.0,
+      0.0,
+      0.0333,
+      0.0625,
+      0.05,
+      0.0583,
+      0.0714,
+      0.075,
+      0.0722,
+      0.07,
+      0.0727,
+      0.0708,
+      0.0692,
+      0.0714,
+      0.07,
+      0.0733,
+      0.0767,
+      0.0767,
+      0.0733,
+      0.08
+    ],
+    "reflection_skill": [
+      0.0,
+      0.05,
+      0.0833,
+      0.1125,
+      0.15,
+      0.2167,
+      0.2714,
+      0.325,
+      0.3611,
+      0.41,
+      0.4545,
+      0.4792,
+      0.5077,
+      0.5321,
+      0.56,
+      0.61,
+      0.6633,
+      0.7133,
+      0.7667,
+      0.8067
+    ],
+    "full": [
+      0.35,
+      0.45,
+      0.5,
+      0.55,
+      0.63,
+      0.675,
+      0.7143,
+      0.7312,
+      0.7611,
+      0.785,
+      0.8045,
+      0.8167,
+      0.8308,
+      0.8429,
+      0.8533,
+      0.8967,
+      0.9267,
+      0.9533,
+      0.9733,
+      0.9767
+    ]
+  }
+}

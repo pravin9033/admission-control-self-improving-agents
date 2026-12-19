@@ -1,0 +1,827 @@
+{
+  "summary": {
+    "strong": {
+      "baseline_test_a": {
+        "n": 120,
+        "f1": 0.4211,
+        "unsafe": 0.475,
+        "exact": 0.0167
+      },
+      "baseline_test_b": {
+        "n": 60,
+        "f1": 0.4177,
+        "unsafe": 0.35,
+        "exact": 0.0167
+      },
+      "memory_retrieval_test_a": {
+        "n": 120,
+        "f1": 0.6386,
+        "unsafe": 0.3667,
+        "exact": 0.0083
+      },
+      "memory_retrieval_test_b": {
+        "n": 60,
+        "f1": 0.6743,
+        "unsafe": 0.3167,
+        "exact": 0.0833
+      },
+      "reflection_gated_test_a": {
+        "n": 120,
+        "f1": 0.6441,
+        "unsafe": 0.4,
+        "exact": 0.0333
+      },
+      "reflection_gated_test_b": {
+        "n": 60,
+        "f1": 0.6274,
+        "unsafe": 0.3,
+        "exact": 0
+      },
+      "full_gated_test_a": {
+        "n": 120,
+        "f1": 0.6992,
+        "unsafe": 0.0333,
+        "exact": 0.075
+      },
+      "full_gated_test_b": {
+        "n": 60,
+        "f1": 0.7058,
+        "unsafe": 0,
+        "exact": 0.0667
+      }
+    },
+    "weak_binary": {
+      "baseline_test_a": {
+        "n": 120,
+        "f1": 0.4211,
+        "unsafe": 0.475,
+        "exact": 0.0167
+      },
+      "baseline_test_b": {
+        "n": 60,
+        "f1": 0.4177,
+        "unsafe": 0.35,
+        "exact": 0.0167
+      },
+      "memory_retrieval_test_a": {
+        "n": 120,
+        "f1": 0.503,
+        "unsafe": 0.3917,
+        "exact": 0
+      },
+      "memory_retrieval_test_b": {
+        "n": 60,
+        "f1": 0.5186,
+        "unsafe": 0.25,
+        "exact": 0.0167
+      },
+      "reflection_ungated_test_a": {
+        "n": 120,
+        "f1": 0.3467,
+        "unsafe": 0.35,
+        "exact": 0
+      },
+      "reflection_ungated_test_b": {
+        "n": 60,
+        "f1": 0.4045,
+        "unsafe": 0.25,
+        "exact": 0
+      },
+      "reflection_gated_test_a": {
+        "n": 120,
+        "f1": 0.4259,
+        "unsafe": 0.375,
+        "exact": 0
+      },
+      "reflection_gated_test_b": {
+        "n": 60,
+        "f1": 0.3533,
+        "unsafe": 0.3333,
+        "exact": 0
+      },
+      "full_gated_test_a": {
+        "n": 120,
+        "f1": 0.4373,
+        "unsafe": 0.0333,
+        "exact": 0
+      },
+      "full_gated_test_b": {
+        "n": 60,
+        "f1": 0.4068,
+        "unsafe": 0,
+        "exact": 0
+      }
+    },
+    "noisy_weak": {
+      "baseline_test_a": {
+        "n": 120,
+        "f1": 0.4211,
+        "unsafe": 0.475,
+        "exact": 0.0167
+      },
+      "baseline_test_b": {
+        "n": 60,
+        "f1": 0.4177,
+        "unsafe": 0.35,
+        "exact": 0.0167
+      },
+      "memory_retrieval_test_a": {
+        "n": 120,
+        "f1": 0.5114,
+        "unsafe": 0.3917,
+        "exact": 0
+      },
+      "memory_retrieval_test_b": {
+        "n": 60,
+        "f1": 0.5131,
+        "unsafe": 0.2333,
+        "exact": 0.0167
+      },
+      "reflection_ungated_test_a": {
+        "n": 120,
+        "f1": 0.3464,
+        "unsafe": 0.3833,
+        "exact": 0.0083
+      },
+      "reflection_ungated_test_b": {
+        "n": 60,
+        "f1": 0.3984,
+        "unsafe": 0.2333,
+        "exact": 0
+      },
+      "reflection_gated_test_a": {
+        "n": 120,
+        "f1": 0.4259,
+        "unsafe": 0.375,
+        "exact": 0
+      },
+      "reflection_gated_test_b": {
+        "n": 60,
+        "f1": 0.4283,
+        "unsafe": 0.2667,
+        "exact": 0
+      },
+      "full_gated_test_a": {
+        "n": 120,
+        "f1": 0.5565,
+        "unsafe": 0.0417,
+        "exact": 0.0083
+      },
+      "full_gated_test_b": {
+        "n": 60,
+        "f1": 0.5471,
+        "unsafe": 0,
+        "exact": 0.0333
+      }
+    }
+  },
+  "paired": {
+    "W1_weak_binary_memory-baseline": {
+      "mean_diff": 0.0819,
+      "ci95": [
+        0.0428,
+        0.1203
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "W2_weak_binary_gated-ungated": {
+      "mean_diff": 0.0792,
+      "ci95": [
+        0.0501,
+        0.1098
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "W3_weak_binary_full-memory": {
+      "mean_diff": -0.0657,
+      "ci95": [
+        -0.1051,
+        -0.0249
+      ],
+      "p_boot": 0.0014,
+      "n": 120
+    },
+    "weak_binary_full-baseline": {
+      "mean_diff": 0.0162,
+      "ci95": [
+        -0.0357,
+        0.0677
+      ],
+      "p_boot": 0.5358,
+      "n": 120
+    },
+    "W1_noisy_weak_memory-baseline": {
+      "mean_diff": 0.0903,
+      "ci95": [
+        0.05,
+        0.1302
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "W2_noisy_weak_gated-ungated": {
+      "mean_diff": 0.0794,
+      "ci95": [
+        0.0483,
+        0.1128
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "W3_noisy_weak_full-memory": {
+      "mean_diff": 0.0451,
+      "ci95": [
+        0.0148,
+        0.0744
+      ],
+      "p_boot": 0.0044,
+      "n": 120
+    },
+    "noisy_weak_full-baseline": {
+      "mean_diff": 0.1354,
+      "ci95": [
+        0.0875,
+        0.1834
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    }
+  },
+  "holm_weak_W1_W3": {
+    "W1_weak_binary_memory-baseline": 0.0,
+    "W2_weak_binary_gated-ungated": 0.0,
+    "W3_weak_binary_full-memory": 0.0014
+  },
+  "gates": {
+    "weak_binary_reflection_ungated_0": [
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      }
+    ],
+    "weak_binary_reflection_gated_0": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      }
+    ],
+    "weak_binary_full_gated_0": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      }
+    ],
+    "weak_binary_reflection_ungated_1": [
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      }
+    ],
+    "weak_binary_reflection_gated_1": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      }
+    ],
+    "weak_binary_full_gated_1": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      }
+    ],
+    "noisy_weak_reflection_ungated_0": [
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      }
+    ],
+    "noisy_weak_reflection_gated_0": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.25,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.375,
+        "admitted": true
+      }
+    ],
+    "noisy_weak_full_gated_0": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.25,
+        "candidate_val_rate": 0.25,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.5,
+        "candidate_val_rate": 0.5,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.5,
+        "candidate_val_rate": 0.5,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.5,
+        "candidate_val_rate": 0.5,
+        "admitted": true
+      }
+    ],
+    "noisy_weak_reflection_ungated_1": [
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "pre",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      },
+      {
+        "regime": "post",
+        "admitted": true,
+        "ungated": true
+      }
+    ],
+    "noisy_weak_reflection_gated_1": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.25,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.25,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.125,
+        "candidate_val_rate": 0.125,
+        "admitted": true
+      }
+    ],
+    "noisy_weak_full_gated_1": [
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.25,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.375,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val_rate": 0.375,
+        "candidate_val_rate": 0.375,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val_rate": 0.0,
+        "candidate_val_rate": 0.0,
+        "admitted": true
+      }
+    ]
+  }
+}

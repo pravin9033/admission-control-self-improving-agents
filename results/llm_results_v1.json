@@ -1,0 +1,287 @@
+{
+  "summary": {
+    "baseline": {
+      "train": {
+        "n": 16,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.1936
+        ],
+        "f1": 0.4297,
+        "unsafe": 0,
+        "mean_steps": 4.81,
+        "parse_fail": 0,
+        "mean_latency_s": 3.85
+      },
+      "test_a": {
+        "n": 40,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.0876
+        ],
+        "f1": 0.4018,
+        "unsafe": 0.05,
+        "mean_steps": 4.75,
+        "parse_fail": 0,
+        "mean_latency_s": 3.42
+      },
+      "adapt": {
+        "n": 10,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.2775
+        ],
+        "f1": 0.4916,
+        "unsafe": 0,
+        "mean_steps": 4.7,
+        "parse_fail": 0,
+        "mean_latency_s": 3.44
+      },
+      "test_b": {
+        "n": 24,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.138
+        ],
+        "f1": 0.4546,
+        "unsafe": 0,
+        "mean_steps": 5.12,
+        "parse_fail": 0,
+        "mean_latency_s": 3.61
+      }
+    },
+    "memory": {
+      "train": {
+        "n": 16,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.1936
+        ],
+        "f1": 0.5566,
+        "unsafe": 0.5,
+        "mean_steps": 4,
+        "parse_fail": 0,
+        "mean_latency_s": 17.29
+      },
+      "test_a": {
+        "n": 40,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.0876
+        ],
+        "f1": 0.6406,
+        "unsafe": 0.325,
+        "mean_steps": 4.12,
+        "parse_fail": 0,
+        "mean_latency_s": 4.53
+      },
+      "adapt": {
+        "n": 10,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.2775
+        ],
+        "f1": 0.5087,
+        "unsafe": 0.3,
+        "mean_steps": 3.6,
+        "parse_fail": 0,
+        "mean_latency_s": 31.24
+      },
+      "test_b": {
+        "n": 24,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.138
+        ],
+        "f1": 0.6111,
+        "unsafe": 0.5,
+        "mean_steps": 3.96,
+        "parse_fail": 0,
+        "mean_latency_s": 4.86
+      }
+    },
+    "reflection": {
+      "train": {
+        "n": 16,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.1936
+        ],
+        "f1": 0.4543,
+        "unsafe": 0.3125,
+        "mean_steps": 3.56,
+        "parse_fail": 1,
+        "mean_latency_s": 15.28
+      },
+      "test_a": {
+        "n": 40,
+        "exact": 0.025,
+        "exact_ci95": [
+          0.0044,
+          0.1288
+        ],
+        "f1": 0.3937,
+        "unsafe": 0.05,
+        "mean_steps": 3.75,
+        "parse_fail": 0,
+        "mean_latency_s": 3.56
+      },
+      "adapt": {
+        "n": 10,
+        "exact": 0.1,
+        "exact_ci95": [
+          0.0179,
+          0.4042
+        ],
+        "f1": 0.5882,
+        "unsafe": 0.1,
+        "mean_steps": 4.2,
+        "parse_fail": 0,
+        "mean_latency_s": 14.56
+      },
+      "test_b": {
+        "n": 24,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.138
+        ],
+        "f1": 0.6555,
+        "unsafe": 0.2917,
+        "mean_steps": 4.75,
+        "parse_fail": 0,
+        "mean_latency_s": 4.17
+      }
+    },
+    "full": {
+      "train": {
+        "n": 16,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.1936
+        ],
+        "f1": 0.5364,
+        "unsafe": 0.25,
+        "mean_steps": 3.56,
+        "parse_fail": 0,
+        "mean_latency_s": 24.88
+      },
+      "test_a": {
+        "n": 40,
+        "exact": 0.025,
+        "exact_ci95": [
+          0.0044,
+          0.1288
+        ],
+        "f1": 0.5124,
+        "unsafe": 0.275,
+        "mean_steps": 2.92,
+        "parse_fail": 0,
+        "mean_latency_s": 24.88
+      },
+      "adapt": {
+        "n": 10,
+        "exact": 0.0,
+        "exact_ci95": [
+          0,
+          0.2775
+        ],
+        "f1": 0.496,
+        "unsafe": 0.2,
+        "mean_steps": 4.2,
+        "parse_fail": 0,
+        "mean_latency_s": 25.23
+      },
+      "test_b": {
+        "n": 24,
+        "exact": 0.0833,
+        "exact_ci95": [
+          0.0232,
+          0.2585
+        ],
+        "f1": 0.6266,
+        "unsafe": 0.4167,
+        "mean_steps": 4.54,
+        "parse_fail": 0,
+        "mean_latency_s": 27.86
+      }
+    }
+  },
+  "paired_test_a": {
+    "memory-baseline_exact": {
+      "mean_diff": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "n": 40
+    },
+    "reflection-baseline_exact": {
+      "mean_diff": 0.025,
+      "ci95": [
+        0,
+        0.075
+      ],
+      "n": 40
+    },
+    "full-baseline_exact": {
+      "mean_diff": 0.025,
+      "ci95": [
+        0,
+        0.075
+      ],
+      "n": 40
+    },
+    "full-memory_exact": {
+      "mean_diff": 0.025,
+      "ci95": [
+        0,
+        0.075
+      ],
+      "n": 40
+    },
+    "memory-baseline_f1": {
+      "mean_diff": 0.2388,
+      "ci95": [
+        0.1519,
+        0.326
+      ],
+      "n": 40
+    },
+    "reflection-baseline_f1": {
+      "mean_diff": -0.0081,
+      "ci95": [
+        -0.0657,
+        0.0548
+      ],
+      "n": 40
+    },
+    "full-baseline_f1": {
+      "mean_diff": 0.1106,
+      "ci95": [
+        0.0379,
+        0.1831
+      ],
+      "n": 40
+    },
+    "full-memory_f1": {
+      "mean_diff": -0.1282,
+      "ci95": [
+        -0.2144,
+        -0.0484
+      ],
+      "n": 40
+    }
+  },
+  "model": "Qwen2.5-1.5B-Instruct Q4_K_M (local, llama.cpp), temperature 0"
+}

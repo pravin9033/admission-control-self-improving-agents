@@ -1,0 +1,65 @@
+# Admission Control for Self-Improving Agents
+
+Code, pre-registrations, raw logs, and results for the paper
+"Admission Control for Self-Improving Agents: A Verifier-Gated Learning Loop"
+by Pravin Singh.
+
+## What this repository contains
+
+- `design/` — Pre-registration documents, written before data collection:
+  - `DESIGN_V3.md` — primary pre-registered experiment
+  - `DESIGN_WEAK.md` — weak and noisy feedback experiment
+  - `DESIGN_FOLLOWUP.md` — verifier ablations and gate-resolution study
+- `code/` — Experiment harnesses:
+  - `experiment.py`, `experiment_v2.py` — Pilot 1 and Pilot 2
+  - `experiment_v3.py` — primary pre-registered experiment
+  - `experiment_weak.py` — weak/noisy feedback (checkpointing, resumable)
+  - `experiment_followup.py` — verifier ablations and gate resolution
+  - `analyze.py` — pilot analysis
+- `results/` — Raw per-task logs (JSONL) and aggregated results (JSON)
+  for every study, including gate logs in the `final_state` records.
+- `figures/` — Validation and degradation charts.
+- `synthetic/` — Controlled synthetic prototype (`prototype.py`),
+  its results, and chart.
+
+## Model and setup
+
+- Model: Qwen2.5-1.5B-Instruct, Q4_K_M GGUF quantization, run locally
+  with llama.cpp via `llama-cpp-python`, temperature 0.
+- No external model API was used. All experiments ran on CPU.
+- Task suites are generated from fixed seeds (1000 and 2000 replicates);
+  see the design documents for suite construction and rule shifts.
+
+## Reproducing
+
+```bash
+pip install llama-cpp-python matplotlib
+# Download the model file and place it next to the code:
+# Qwen2.5-1.5B-Instruct Q4_K_M GGUF (about 1.1 GB)
+python code/experiment_v3.py        # primary experiment
+python code/experiment_weak.py      # weak/noisy feedback
+python code/experiment_followup.py  # ablations and gate resolution
+python synthetic/prototype.py       # synthetic prototype
+```
+
+Note: the harnesses write logs next to the code and resume from
+checkpoints. To rerun from scratch, delete the corresponding
+`results_*.jsonl` and state files first. Full reruns take hours on CPU;
+the raw logs in `results/` let you verify every table without rerunning.
+
+## Headline findings
+
+- Retrieval memory plus a deterministic verifier matches the full gated
+  learning loop (F1 0.705 vs 0.699; unsafe plans 2.5% vs 3.3%).
+- Admission control prevents degradation from self-written lessons
+  (gated vs ungated reflection under weak feedback: F1 0.426 vs 0.347)
+  but does not by itself create improvement beyond memory plus verifier.
+- Validation quality and learning quality are different bottlenecks:
+  more selective gating under weak feedback restores selectivity
+  (admissions 9/16 to 3/16) without improving performance.
+
+## Disclosure
+
+AI assistance was used in drafting the manuscript and in writing the
+prototype and experiment code. The author takes full responsibility
+for the content.

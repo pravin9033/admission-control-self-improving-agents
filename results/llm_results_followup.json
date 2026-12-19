@@ -1,0 +1,726 @@
+{
+  "summary": {
+    "strong_baseline_test_a": {
+      "n": 120,
+      "f1": 0.4211,
+      "unsafe": 0.475,
+      "exact": 0.0167
+    },
+    "strong_baseline_test_b": {
+      "n": 60,
+      "f1": 0.4177,
+      "unsafe": 0.35,
+      "exact": 0.0167
+    },
+    "strong_memory_retrieval_test_a": {
+      "n": 120,
+      "f1": 0.6386,
+      "unsafe": 0.3667,
+      "exact": 0.0083
+    },
+    "strong_memory_retrieval_test_b": {
+      "n": 60,
+      "f1": 0.6743,
+      "unsafe": 0.3167,
+      "exact": 0.0833
+    },
+    "strong_reflection_gated_test_a": {
+      "n": 120,
+      "f1": 0.6441,
+      "unsafe": 0.4,
+      "exact": 0.0333
+    },
+    "strong_reflection_gated_test_b": {
+      "n": 60,
+      "f1": 0.6274,
+      "unsafe": 0.3,
+      "exact": 0
+    },
+    "strong_full_gated_test_a": {
+      "n": 120,
+      "f1": 0.6992,
+      "unsafe": 0.0333,
+      "exact": 0.075
+    },
+    "strong_full_gated_test_b": {
+      "n": 60,
+      "f1": 0.7058,
+      "unsafe": 0,
+      "exact": 0.0667
+    },
+    "weak_reflection_gated_val8_test_a": {
+      "n": 120,
+      "f1": 0.4259,
+      "unsafe": 0.375,
+      "exact": 0
+    },
+    "weak_reflection_gated_val8_test_b": {
+      "n": 60,
+      "f1": 0.3533,
+      "unsafe": 0.3333,
+      "exact": 0
+    },
+    "weak_reflection_ungated_test_a": {
+      "n": 120,
+      "f1": 0.3467,
+      "unsafe": 0.35,
+      "exact": 0
+    },
+    "weak_reflection_ungated_test_b": {
+      "n": 60,
+      "f1": 0.4045,
+      "unsafe": 0.25,
+      "exact": 0
+    },
+    "retrieval_verifier_test_a": {
+      "n": 120,
+      "f1": 0.7054,
+      "unsafe": 0.025,
+      "exact": 0.0333
+    },
+    "retrieval_verifier_test_b": {
+      "n": 60,
+      "f1": 0.7328,
+      "unsafe": 0,
+      "exact": 0.1333
+    },
+    "gated_no_memory_test_a": {
+      "n": 120,
+      "f1": 0.6819,
+      "unsafe": 0.0417,
+      "exact": 0.075
+    },
+    "gated_no_memory_test_b": {
+      "n": 60,
+      "f1": 0.6877,
+      "unsafe": 0,
+      "exact": 0.0667
+    },
+    "full_imperfect_verifier_test_a": {
+      "n": 120,
+      "f1": 0.6765,
+      "unsafe": 0.1083,
+      "exact": 0.0417
+    },
+    "full_imperfect_verifier_test_b": {
+      "n": 60,
+      "f1": 0.7202,
+      "unsafe": 0.0667,
+      "exact": 0.0833
+    },
+    "gated_val16_test_a": {
+      "n": 120,
+      "f1": 0.4259,
+      "unsafe": 0.375,
+      "exact": 0
+    },
+    "gated_val16_test_b": {
+      "n": 60,
+      "f1": 0.4485,
+      "unsafe": 0.2333,
+      "exact": 0
+    },
+    "gated_val32_test_a": {
+      "n": 120,
+      "f1": 0.4217,
+      "unsafe": 0.475,
+      "exact": 0.0167
+    },
+    "gated_val32_test_b": {
+      "n": 60,
+      "f1": 0.4048,
+      "unsafe": 0.3333,
+      "exact": 0
+    },
+    "gated_margin8_test_a": {
+      "n": 120,
+      "f1": 0.4217,
+      "unsafe": 0.475,
+      "exact": 0.0167
+    },
+    "gated_margin8_test_b": {
+      "n": 60,
+      "f1": 0.3483,
+      "unsafe": 0.3167,
+      "exact": 0
+    }
+  },
+  "paired": {
+    "A1_retrieval_verifier_minus_full_unsafe": {
+      "mean_diff": -0.0083,
+      "ci95": [
+        -0.025,
+        0
+      ],
+      "p_boot": 0.726,
+      "n": 120
+    },
+    "A2_full_minus_retrieval_verifier_f1": {
+      "mean_diff": -0.0061,
+      "ci95": [
+        -0.0304,
+        0.0181
+      ],
+      "p_boot": 0.6306,
+      "n": 120
+    },
+    "A3_full_minus_gated_no_memory_f1": {
+      "mean_diff": 0.0173,
+      "ci95": [
+        -0.0183,
+        0.0545
+      ],
+      "p_boot": 0.3432,
+      "n": 120
+    },
+    "A4_imperfect_minus_full_unsafe": {
+      "mean_diff": 0.075,
+      "ci95": [
+        0.025,
+        0.125
+      ],
+      "p_boot": 0.0032,
+      "n": 120
+    },
+    "retrieval_verifier_minus_memory_f1": {
+      "mean_diff": 0.0667,
+      "ci95": [
+        0.0459,
+        0.088
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "B2_val16_minus_val8_f1": {
+      "mean_diff": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "p_boot": 1,
+      "n": 120
+    },
+    "B2_val32_minus_val8_f1": {
+      "mean_diff": -0.0042,
+      "ci95": [
+        -0.0328,
+        0.0257
+      ],
+      "p_boot": 0.7694,
+      "n": 120
+    },
+    "B2_margin8_minus_val8_f1": {
+      "mean_diff": -0.0042,
+      "ci95": [
+        -0.0325,
+        0.0248
+      ],
+      "p_boot": 0.7652,
+      "n": 120
+    }
+  },
+  "gates": {
+    "A_retrieval_verifier_0": [],
+    "A_retrieval_verifier_1": [],
+    "A_gated_no_memory_0": [
+      {
+        "regime": "pre",
+        "current_val": 0.5196,
+        "candidate_val": 0.6411,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6411,
+        "candidate_val": 0.5938,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6411,
+        "candidate_val": 0.6285,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6411,
+        "candidate_val": 0.5879,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6411,
+        "candidate_val": 0.5438,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6218,
+        "candidate_val": 0.5529,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6218,
+        "candidate_val": 0.587,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6218,
+        "candidate_val": 0.6083,
+        "admitted": false
+      }
+    ],
+    "A_gated_no_memory_1": [
+      {
+        "regime": "pre",
+        "current_val": 0.5532,
+        "candidate_val": 0.6805,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6805,
+        "candidate_val": 0.6353,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6805,
+        "candidate_val": 0.6615,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6805,
+        "candidate_val": 0.603,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6805,
+        "candidate_val": 0.6199,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.5945,
+        "candidate_val": 0.6138,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6138,
+        "candidate_val": 0.6201,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6201,
+        "candidate_val": 0.5532,
+        "admitted": false
+      }
+    ],
+    "A_full_imperfect_verifier_0": [
+      {
+        "regime": "pre",
+        "current_val": 0.5196,
+        "candidate_val": 0.6239,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6239,
+        "candidate_val": 0.5458,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6239,
+        "candidate_val": 0.2377,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6239,
+        "candidate_val": 0.6239,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6239,
+        "candidate_val": 0.6088,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.4848,
+        "candidate_val": 0.5569,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.5569,
+        "candidate_val": 0.5569,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.5569,
+        "candidate_val": 0.5427,
+        "admitted": false
+      }
+    ],
+    "A_full_imperfect_verifier_1": [
+      {
+        "regime": "pre",
+        "current_val": 0.5532,
+        "candidate_val": 0.6055,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6055,
+        "candidate_val": 0.6141,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6141,
+        "candidate_val": 0.6075,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6141,
+        "candidate_val": 0.5653,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.6141,
+        "candidate_val": 0.6049,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6029,
+        "candidate_val": 0.5794,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6029,
+        "candidate_val": 0.6535,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.6535,
+        "candidate_val": 0.6162,
+        "admitted": false
+      }
+    ],
+    "B_gated_val16_0": [
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.125,
+        "admitted": true
+      }
+    ],
+    "B_gated_val16_1": [
+      {
+        "regime": "pre",
+        "current_val": 0.1875,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.1875,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.1875,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.1875,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.1875,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0625,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0625,
+        "admitted": false
+      }
+    ],
+    "B_gated_val32_0": [
+      {
+        "regime": "pre",
+        "current_val": 0.0625,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0625,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0625,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0625,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0625,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0312,
+        "candidate_val": 0.0312,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0312,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0312,
+        "candidate_val": 0.0312,
+        "admitted": true
+      }
+    ],
+    "B_gated_val32_1": [
+      {
+        "regime": "pre",
+        "current_val": 0.125,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.125,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.125,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.125,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.125,
+        "candidate_val": 0.0312,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0625,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0625,
+        "candidate_val": 0.0625,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0625,
+        "candidate_val": 0.0312,
+        "admitted": false
+      }
+    ],
+    "B_gated_margin8_0": [
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0,
+        "candidate_val": 0.125,
+        "admitted": true
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.125,
+        "candidate_val": 0.125,
+        "admitted": false
+      }
+    ],
+    "B_gated_margin8_1": [
+      {
+        "regime": "pre",
+        "current_val": 0.25,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.25,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.25,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.25,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "pre",
+        "current_val": 0.25,
+        "candidate_val": 0.125,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0,
+        "candidate_val": 0.0,
+        "admitted": false
+      },
+      {
+        "regime": "post",
+        "current_val": 0.0,
+        "candidate_val": 0.125,
+        "admitted": true
+      }
+    ]
+  }
+}
