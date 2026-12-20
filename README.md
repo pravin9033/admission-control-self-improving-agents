@@ -10,11 +10,15 @@ by Pravin Singh.
   - `DESIGN_V3.md` — primary pre-registered experiment
   - `DESIGN_WEAK.md` — weak and noisy feedback experiment
   - `DESIGN_FOLLOWUP.md` — verifier ablations and gate-resolution study
+  - `DESIGN_FAMILY.md` — second-model-family replication (Llama 3.2 3B)
+  - `DESIGN_TOOLS.md` — tool-execution study (with disclosed amendment)
 - `code/` — Experiment harnesses:
   - `experiment.py`, `experiment_v2.py` — Pilot 1 and Pilot 2
   - `experiment_v3.py` — primary pre-registered experiment
   - `experiment_weak.py` — weak/noisy feedback (checkpointing, resumable)
   - `experiment_followup.py` — verifier ablations and gate resolution
+  - `experiment_family.py` — Llama 3.2 3B replication
+  - `experiment_tools.py` — stateful tool-execution study
   - `analyze.py` — pilot analysis
 - `results/` — Raw per-task logs (JSONL) and aggregated results (JSON)
   for every study, including gate logs in the `final_state` records.
@@ -39,6 +43,8 @@ pip install llama-cpp-python matplotlib
 python code/experiment_v3.py        # primary experiment
 python code/experiment_weak.py      # weak/noisy feedback
 python code/experiment_followup.py  # ablations and gate resolution
+python code/experiment_family.py    # Llama 3.2 3B replication
+python code/experiment_tools.py     # tool-execution study
 python synthetic/prototype.py       # synthetic prototype
 ```
 

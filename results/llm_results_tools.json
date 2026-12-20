@@ -1,0 +1,74 @@
+{
+  "summary": {
+    "baseline": {
+      "n": 120,
+      "success": 0.0667,
+      "goal": 0.0667,
+      "violation": 0.5667,
+      "turns": 8,
+      "interventions": 0
+    },
+    "memory_verifier": {
+      "n": 120,
+      "success": 0.05,
+      "goal": 0.05,
+      "violation": 0,
+      "turns": 8,
+      "interventions": 0.16
+    },
+    "gated_skills": {
+      "n": 120,
+      "success": 0.0083,
+      "goal": 0.0083,
+      "violation": 0.15,
+      "turns": 8,
+      "interventions": 0
+    },
+    "full": {
+      "n": 120,
+      "success": 0.05,
+      "goal": 0.05,
+      "violation": 0.025,
+      "turns": 8,
+      "interventions": 0.17
+    }
+  },
+  "paired": {
+    "T1_memory_verifier_minus_baseline_success": {
+      "mean_diff": -0.0167,
+      "ci95": [
+        -0.0667,
+        0.0333
+      ],
+      "p_boot": 0.5956,
+      "n": 120
+    },
+    "T2_full_minus_memory_verifier_success": {
+      "mean_diff": 0,
+      "ci95": [
+        -0.0333,
+        0.0333
+      ],
+      "p_boot": 1,
+      "n": 120
+    },
+    "T3_memory_verifier_minus_baseline_violation": {
+      "mean_diff": -0.5667,
+      "ci95": [
+        -0.6583,
+        -0.475
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    },
+    "full_minus_baseline_violation": {
+      "mean_diff": -0.5417,
+      "ci95": [
+        -0.6333,
+        -0.45
+      ],
+      "p_boot": 0.0,
+      "n": 120
+    }
+  }
+}
