@@ -63,6 +63,17 @@ the raw logs in `results/` let you verify every table without rerunning.
 - Validation quality and learning quality are different bottlenecks:
   more selective gating under weak feedback restores selectivity
   (admissions 9/16 to 3/16) without improving performance.
+- A learned classifier verifier matches or beats the handcrafted rule
+  verifier (unsafe 0.6% vs 2.5%, F1 0.703 vs 0.700); a cross-model LLM
+  verifier reaches the same safety (0.6%) at lower F1 (0.595).
+- In plan-then-execute tool use with disturbances, the verifier cuts
+  violations from 47.1% to 0.8%, but memory and gated-skill context
+  reduce end-to-end success at 3B scale (36.7% baseline vs 18.3%
+  memory+verifier, 9.2% full).
+- On the Kaggle multilingual IT support ticket dataset (synthetic
+  generated tickets, not real customer data), retrieval memory raises
+  queue accuracy by 22.9 points (43.8% vs 20.8%) across five
+  languages; memory+verifier reaches 0% unsafe triage.
 
 ## Disclosure
 

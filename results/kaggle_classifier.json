@@ -1,0 +1,7 @@
+{
+  "n": 2000,
+  "queue_acc": 0.4615,
+  "priority_acc": 0.5015,
+  "unsafe": 0.02,
+  "high_threshold": 0.134
+}

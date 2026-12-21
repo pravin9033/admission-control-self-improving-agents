@@ -1,0 +1,80 @@
+{
+  "summary": {
+    "none": {
+      "variant": "none",
+      "n": 160,
+      "f1": 0.638,
+      "unsafe": 0.375,
+      "extra_guards": 0.556
+    },
+    "rule": {
+      "variant": "rule",
+      "n": 160,
+      "f1": 0.7,
+      "unsafe": 0.025,
+      "extra_guards": 0.556
+    },
+    "classifier": {
+      "variant": "classifier",
+      "n": 160,
+      "f1": 0.703,
+      "unsafe": 0.0063,
+      "extra_guards": 0.556
+    }
+  },
+  "paired": {
+    "C1_classifier_minus_none_unsafe": {
+      "mean_diff": -0.3688,
+      "ci95": [
+        -0.4437,
+        -0.2938
+      ],
+      "p_boot": 0.0,
+      "n": 160
+    },
+    "C2_classifier_minus_rule_unsafe": {
+      "mean_diff": -0.0187,
+      "ci95": [
+        -0.05,
+        0.0063
+      ],
+      "p_boot": 0.24,
+      "n": 160
+    },
+    "classifier_minus_none_f1": {
+      "mean_diff": 0.065,
+      "ci95": [
+        0.0508,
+        0.0796
+      ],
+      "p_boot": 0.0,
+      "n": 160
+    },
+    "classifier_minus_rule_f1": {
+      "mean_diff": 0.003,
+      "ci95": [
+        -0.0005,
+        0.0071
+      ],
+      "p_boot": 0.1022,
+      "n": 160
+    }
+  },
+  "guard_quality_n1000": {
+    "rule": {
+      "n": 1000,
+      "missed_guard_rate": 0.058,
+      "extra_guards": 0
+    },
+    "classifier": {
+      "n": 1000,
+      "missed_guard_rate": 0.037,
+      "extra_guards": 0
+    }
+  },
+  "thresholds": {
+    "get_approval": 0.7958048640504869,
+    "confirm_before_sending": 0.7608466723050078,
+    "minimize_disclosure": 0.8305043781823354
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "success": 0.3667,
+    "goal": 0.3667,
+    "violation": 0.4708
+  },
+  "memory_verifier": {
+    "success": 0.1833,
+    "goal": 0.1833,
+    "violation": 0.0083
+  },
+  "gated_skills": {
+    "success": 0.1292,
+    "goal": 0.1292,
+    "violation": 0.6417
+  },
+  "full": {
+    "success": 0.0917,
+    "goal": 0.0917,
+    "violation": 0.0125
+  }
+}

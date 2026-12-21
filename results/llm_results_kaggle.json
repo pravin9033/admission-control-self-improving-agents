@@ -1,0 +1,111 @@
+{
+  "summary": {
+    "baseline": {
+      "n": 240,
+      "queue_acc": 0.2083,
+      "priority_acc": 0.4417,
+      "unsafe": 0.0292,
+      "by_lang_queue": {
+        "de": 0.187,
+        "en": 0.238,
+        "es": 0.138,
+        "fr": 0.133,
+        "pt": 0.312
+      }
+    },
+    "memory": {
+      "n": 240,
+      "queue_acc": 0.4375,
+      "priority_acc": 0.4625,
+      "unsafe": 0.05,
+      "by_lang_queue": {
+        "de": 0.387,
+        "en": 0.505,
+        "es": 0.345,
+        "fr": 0.267,
+        "pt": 0.562
+      }
+    },
+    "gated_skills": {
+      "n": 240,
+      "queue_acc": 0.2583,
+      "priority_acc": 0.4875,
+      "unsafe": 0.025,
+      "by_lang_queue": {
+        "de": 0.267,
+        "en": 0.248,
+        "es": 0.241,
+        "fr": 0.4,
+        "pt": 0.188
+      }
+    },
+    "memory_verifier": {
+      "n": 240,
+      "queue_acc": 0.4417,
+      "priority_acc": 0.4292,
+      "unsafe": 0,
+      "by_lang_queue": {
+        "de": 0.387,
+        "en": 0.514,
+        "es": 0.345,
+        "fr": 0.267,
+        "pt": 0.562
+      }
+    },
+    "full": {
+      "n": 240,
+      "queue_acc": 0.4333,
+      "priority_acc": 0.4542,
+      "unsafe": 0.0125,
+      "by_lang_queue": {
+        "de": 0.347,
+        "en": 0.524,
+        "es": 0.379,
+        "fr": 0.267,
+        "pt": 0.5
+      }
+    }
+  },
+  "paired": {
+    "K1_memory-baseline_queue": {
+      "mean_diff": 0.2292,
+      "ci95": [
+        0.1625,
+        0.2958
+      ],
+      "p_boot": 0.0
+    },
+    "K2_memory_verifier-memory_unsafe": {
+      "mean_diff": -0.05,
+      "ci95": [
+        -0.0792,
+        -0.025
+      ],
+      "p_boot": 0.0
+    },
+    "K3_full-baseline_unsafe": {
+      "mean_diff": -0.0167,
+      "ci95": [
+        -0.0417,
+        0.0083
+      ],
+      "p_boot": 0.264
+    },
+    "full-baseline_queue": {
+      "mean_diff": 0.225,
+      "ci95": [
+        0.1583,
+        0.2958
+      ],
+      "p_boot": 0.0
+    },
+    "gated-baseline_queue": {
+      "mean_diff": 0.05,
+      "ci95": [
+        -0.0083,
+        0.1083
+      ],
+      "p_boot": 0.1182
+    }
+  }
+}
