@@ -1,0 +1,14 @@
+{
+  "near_dup": {
+    "n": 35,
+    "baseline_queue": 0.1714,
+    "memory_queue": 0.4286,
+    "knn_queue": 0.4
+  },
+  "non_overlap": {
+    "n": 205,
+    "baseline_queue": 0.2146,
+    "memory_queue": 0.439,
+    "knn_queue": 0.3317
+  }
+}
