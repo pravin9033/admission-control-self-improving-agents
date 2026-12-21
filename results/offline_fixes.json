@@ -1,0 +1,21 @@
+{
+  "knn": {
+    "n": 240,
+    "queue_acc": 0.3417,
+    "priority_acc": 0.4583,
+    "unsafe": 0.1125
+  },
+  "leakage_and_shift": {
+    "n_test": 240,
+    "exact_dup": 0,
+    "near_dup_majority_shingle_overlap": 35,
+    "same_dist_new_seed": {
+      "missed_guard_rate": 0.035,
+      "extra_guards": 0
+    },
+    "shifted_thresholds": {
+      "missed_guard_rate": 0.051,
+      "extra_guards": 0.103
+    }
+  }
+}

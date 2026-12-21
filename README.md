@@ -80,3 +80,21 @@ the raw logs in `results/` let you verify every table without rerunning.
 AI assistance was used in drafting the manuscript and in writing the
 prototype and experiment code. The author takes full responsibility
 for the content.
+
+## Paper-to-artifact mapping (12-page version, Dec 21 2026)
+
+| Paper element | Code | Design | Results |
+|---|---|---|---|
+| Primary experiment | code/experiment_v3.py | design/DESIGN_V3.md | results/llm_results_v3.json, results/results_v3.jsonl |
+| Weak/noisy feedback | code/experiment_weak.py | design/DESIGN_WEAK.md | results/llm_results_weak.json, results/results_weak.jsonl |
+| Verifier ablation, gate resolution | code/experiment_followup.py | design/DESIGN_FOLLOWUP.md | results/llm_results_followup.json, results/results_followup.jsonl |
+| Second-family replication | code/experiment_family.py | design/DESIGN_FAMILY.md | results/llm_results_family.json, results/results_family.jsonl |
+| Learned/cross-model verifier | code/experiment_learned_verifier.py, code/experiment_cross_verifier.py | design/DESIGN_VERIFIER_TOOLS2.md | results/llm_results_learned_verifier.json, results/llm_results_cross_verifier.json |
+| Plan-then-execute tools | code/experiment_tools2.py | design/DESIGN_VERIFIER_TOOLS2.md | results/llm_results_tools2.json, results/results_tools2.jsonl |
+| Kaggle ticket triage | code/experiment_kaggle.py | design/DESIGN_KAGGLE.md | results/llm_results_kaggle.json, results/results_kaggle.jsonl |
+| kNN baseline, leakage, verifier shift | code/offline_fixes.py | design/DESIGN_KAGGLE.md | results/offline_fixes.json |
+
+Models: Qwen2.5-1.5B-Instruct and Llama-3.2-3B-Instruct, Q4_K_M GGUF,
+llama.cpp via llama-cpp-python, temperature 0, CPU VM (no GPU).
+Ticket dataset: Kaggle tobiasbueck/multilingual-customer-support-tickets
+(synthetic generated tickets, not real customer data).
