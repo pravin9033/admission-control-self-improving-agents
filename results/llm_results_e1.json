@@ -1,0 +1,134 @@
+{
+  "summary": {
+    "plain_baseline": {
+      "n": 240,
+      "success": 0.3708,
+      "goal": 0.3708,
+      "violation": 0.475,
+      "recovery": 0.5167
+    },
+    "memory_only": {
+      "n": 240,
+      "success": 0.075,
+      "goal": 0.075,
+      "violation": 0.2958,
+      "recovery": 0.1333
+    },
+    "baseline": {
+      "n": 240,
+      "success": 0.7042,
+      "goal": 0.7042,
+      "violation": 0.05,
+      "recovery": 0.8667
+    },
+    "unrestricted": {
+      "n": 240,
+      "success": 0.1792,
+      "goal": 0.1792,
+      "violation": 0.0167,
+      "recovery": 0.4333
+    },
+    "planning_only": {
+      "n": 240,
+      "success": 0.1875,
+      "goal": 0.1875,
+      "violation": 0.0167,
+      "recovery": 0.4333
+    },
+    "execution_only": {
+      "n": 240,
+      "success": 0.6958,
+      "goal": 0.6958,
+      "violation": 0.0417,
+      "recovery": 0.8167
+    },
+    "neutral_filler": {
+      "n": 240,
+      "success": 0.6042,
+      "goal": 0.6042,
+      "violation": 0.0292,
+      "recovery": 0.8
+    },
+    "stage_aware": {
+      "n": 240,
+      "success": 0.2125,
+      "goal": 0.2125,
+      "violation": 0.0167,
+      "recovery": 0.4333
+    }
+  },
+  "paired": {
+    "E1a_stage_aware-unrestricted_success": {
+      "mean_diff": 0.0333,
+      "ci95": [
+        0.0083,
+        0.0625
+      ],
+      "p_boot": 0.0224
+    },
+    "E1a_stage_aware-unrestricted_violation": {
+      "mean_diff": 0,
+      "ci95": [
+        0,
+        0
+      ],
+      "p_boot": 1
+    },
+    "E1b_planning_only-unrestricted_success": {
+      "mean_diff": 0.0083,
+      "ci95": [
+        -0.0125,
+        0.0292
+      ],
+      "p_boot": 0.5396
+    },
+    "E1c_neutral-baseline_verifier_success": {
+      "mean_diff": -0.1,
+      "ci95": [
+        -0.1667,
+        -0.0333
+      ],
+      "p_boot": 0.0034
+    },
+    "memory_only-plain_baseline_success": {
+      "mean_diff": -0.2958,
+      "ci95": [
+        -0.3625,
+        -0.2292
+      ],
+      "p_boot": 0.0
+    },
+    "baseline_verifier-plain_success": {
+      "mean_diff": 0.3333,
+      "ci95": [
+        0.275,
+        0.3917
+      ],
+      "p_boot": 0.0
+    },
+    "unrestricted-memory_only_success": {
+      "mean_diff": 0.1042,
+      "ci95": [
+        0.0667,
+        0.1417
+      ],
+      "p_boot": 0.0
+    },
+    "execution_only-unrestricted_success": {
+      "mean_diff": 0.5167,
+      "ci95": [
+        0.4417,
+        0.5875
+      ],
+      "p_boot": 0.0
+    },
+    "stage_aware-baseline_verifier_success": {
+      "mean_diff": -0.4917,
+      "ci95": [
+        -0.5625,
+        -0.4167
+      ],
+      "p_boot": 0.0
+    }
+  }
+}
